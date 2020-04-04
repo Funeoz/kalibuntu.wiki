@@ -12,7 +12,7 @@ Tools with `*` at the end aren't original projects but forks that are more updat
 
 ## Wireless attacks
 
-- [aircrak-ng](https://github.com/aircrack-ng/aircrack-ng)
+- [aircrack-ng](https://github.com/aircrack-ng/aircrack-ng)
 
 ## Exploitation tools
 
