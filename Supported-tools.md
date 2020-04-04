@@ -29,6 +29,7 @@ Tools with `*` at the end aren't original projects but forks that are more updat
 ## Password attacks
 
 - [hydra](https://github.com/vanhauser-thc/thc-hydra)
+- [hashcat](https://github.com/hashcat/hashcat)
 
 ## Reverse engineering
 
