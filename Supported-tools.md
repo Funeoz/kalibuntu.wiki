@@ -14,6 +14,11 @@ Tools with `*` at the end aren't original projects but forks that are more updat
 
 - [aircrack-ng](https://github.com/aircrack-ng/aircrack-ng)
 
+## Web applications
+
+- [burp suite](https://portswigger.net/burp)
+- [wpscan](https://github.com/wpscanteam/wpscan)
+
 ## Exploitation tools
 
 - [metasploit](https://github.com/rapid7/metasploit-framework)
