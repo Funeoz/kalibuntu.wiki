@@ -17,6 +17,7 @@ Tools with `*` at the end aren't original projects but forks that are more updat
 ## Exploitation tools
 
 - [metasploit](https://github.com/rapid7/metasploit-framework)
+- [routersploit](https://github.com/threat9/routersploit)
 
 ## Forensics tools
 
