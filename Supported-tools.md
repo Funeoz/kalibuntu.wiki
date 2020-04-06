@@ -23,6 +23,7 @@ Tools with `*` at the end aren't original projects but forks that are more updat
 
 - [metasploit](https://github.com/rapid7/metasploit-framework)
 - [routersploit](https://github.com/threat9/routersploit)
+- [SET](https://github.com/trustedsec/social-engineer-toolkit)
 
 ## Forensics tools
 
