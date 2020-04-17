@@ -41,6 +41,7 @@ Tools with `*` at the end aren't original projects but forks that are more updat
 ## Reverse engineering
 
 - [apktool](https://github.com/iBotPeaches/Apktool)
+- [ghidra](https://github.com/NationalSecurityAgency/ghidra)
 
 ## Hardware hacking
 
